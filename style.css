@@ -1,0 +1,437 @@
+
+
+
+/* CHat gpt */
+
+
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f4f4ef;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* MAIN CONTAINER */
+
+.hero {
+    width: 88%;
+    max-width: 1056px;
+    min-height: 393px;
+    background-color: #fcf8f1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 45px 53px;
+    gap: 30px;
+}
+
+
+/* LEFT SECTION */
+
+.hero-content {
+    width: 50%;
+    max-width: 470px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    line-height: 1.3;
+    color: #233253;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 span {
+    position: relative;
+    white-space: nowrap;
+}
+
+.hero-content h1 span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 3px;
+    background-color: #e5a64c;
+    transform: rotate(-2deg);
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #62666d;
+    margin-bottom: 35px;
+}
+
+
+/* BUTTON */
+
+.cta-button {
+    display: inline-block;
+    background-color: #39a383;
+    color: white;
+
+    padding: 17px 29px;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #27866b;
+}
+
+
+/* BENEFITS LIST */
+
+.benefits {
+    list-style: none;
+    margin-top: 14px;
+}
+
+.benefits li {
+    font-size: 12px;
+    color: #858990;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.benefits li::before {
+    content: "✓";
+    color: #e9a94e;
+    font-size: 20px;
+}
+
+
+/* RIGHT ILLUSTRATION */
+
+.hero-illustration {
+    width: 50%;
+    max-width: 450px;
+    height: 300px;
+    position: relative;
+}
+
+
+/* BACKGROUND CIRCLE */
+
+.background-circle {
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    background-color: #fbedda;
+    border-radius: 50%;
+
+    top: -5px;
+    left: 75px;
+}
+
+
+/* BROWSER WINDOWS */
+
+.browser {
+    position: absolute;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+}
+
+.main-browser {
+    width: 295px;
+    height: 242px;
+    top: 20px;
+    left: 45px;
+    z-index: 1;
+}
+
+.browser-bar {
+    height: 13px;
+    background-color: #f8dfb8;
+
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding-left: 8px;
+}
+
+.browser-bar span {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+
+/* MAIN BLUE SCREEN */
+
+.main-screen {
+    height: 229px;
+    background-color: #a1adf5;
+    position: relative;
+    padding: 60px 32px;
+}
+
+.brand-logo {
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand-logo strong {
+    font-size: 17px;
+}
+
+.brand-logo small {
+    font-size: 5px;
+    letter-spacing: 2px;
+}
+
+.screen-text {
+    color: white;
+    font-size: 6px;
+    line-height: 1.6;
+    width: 130px;
+    margin-top: 15px;
+}
+
+.subscribe-box {
+    position: absolute;
+    right: 0;
+    bottom: 85px;
+
+    width: 125px;
+    background-color: white;
+    padding: 5px;
+    font-size: 5px;
+    color: #777;
+}
+
+.subscribe-box button {
+    display: block;
+    width: 100%;
+    background-color: #465ce8;
+    border: none;
+    color: white;
+    padding: 5px;
+    font-size: 5px;
+    margin-top: 3px;
+}
+
+
+/* NEWSLETTER WINDOW */
+
+.newsletter {
+    width: 155px;
+    height: 252px;
+    top: 64px;
+    right: 5px;
+    z-index: 2;
+}
+
+.newsletter-content {
+    padding: 13px 15px;
+}
+
+.newsletter-banner {
+    height: 40px;
+    background-color: #a1adf5;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.newsletter-banner strong {
+    font-size: 14px;
+}
+
+.newsletter-banner small {
+    font-size: 5px;
+    letter-spacing: 2px;
+}
+
+.newsletter-content p {
+    font-size: 5px;
+    line-height: 1.5;
+    color: #777;
+    margin-bottom: 7px;
+}
+
+.newsletter-content .small-heading {
+    font-weight: bold;
+    color: #333;
+}
+
+.fake-line {
+    height: 2px;
+    background-color: #eeeeee;
+    margin: 5px 0;
+}
+
+.fake-line.short {
+    width: 65%;
+}
+
+
+/* FLOATING NOTIFICATIONS */
+
+.notification {
+    position: absolute;
+    z-index: 3;
+    width: 85px;
+    height: 43px;
+    background-color: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding: 7px 5px;
+}
+
+.notification p {
+    font-size: 6px;
+    text-align: center;
+    color: #666;
+    line-height: 1.5;
+}
+
+.notification strong {
+    color: #ed747b;
+}
+
+
+/* NOTIFICATION ICONS */
+
+.notification-icon {
+    position: absolute;
+    top: -10px;
+    width: 18px;
+    height: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    border-radius: 3px;
+    font-size: 10px;
+}
+
+.red {
+    background-color: #fa6979;
+}
+
+.green {
+    background-color: #65b58e;
+}
+
+.subscribe-notification {
+    left: 0;
+    top: 170px;
+}
+
+.email-notification {
+    left: -8px;
+    top: 252px;
+}
+
+
+/* SLIDE NUMBER */
+
+.slide-number {
+    position: fixed;
+    bottom: 27px;
+    right: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .hero {
+        padding: 35px;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-illustration {
+        transform: scale(0.85);
+        transform-origin: center;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 30px 0;
+    }
+
+    .hero {
+        width: 92%;
+        flex-direction: column;
+        padding: 35px 25px;
+        gap: 35px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-illustration {
+        width: 100%;
+        transform: scale(0.85);
+        transform-origin: top center;
+    }
+
+    .slide-number {
+        display: none;
+    }
+}
